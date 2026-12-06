@@ -1,11 +1,11 @@
 $packageName = 'zstandard'
-$packageVersion = '1.5.7'
-$urlArray = @('https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-v1.5.7-win32.zip', 'https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-v1.5.7-win64.zip')
+$packageVersion = '1.6.0'
+$urlArray = @('https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win32.zip', 'https://github.com/meta/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip')
 $url = $urlArray[0]
-$checksum = 'c719d64a566128583ad20268be36d0d6b8345f9faebc0f2180ada232035ffabe549f264bcefd17e4cc3a60fd8bb36826323add3ef58c80a0589a35e53fd128db'
+$checksum = '8484b68316dfa95df293c48a81eb6df64a2c8e9dcdb29ad887948e7e564cc10eb3bd70e3ff2cdbaff72c1cd75129dff195ce4867b79cce66587ff94c74c46552'
 $checksumType = 'sha512'
 $url64 = $urlArray[1]
-$checksum64 = 'a96dc5417943c03fa231bf2d6a586b7ae7254fa52fdc15d302f296b5ff88e1ff0f07120a720149eb82ea0f0c65444393ebf05d2ee1bd1db341b803ff65a2e675'
+$checksum64 = '975f2c9fda7ef36514f08f5d1860df2e5eb6a4c68f1bc5f60f90b76f547830572c76118376915a599f04403c408527e41cfda9cae57255d8bf5423cdfe76fe6b'
 $checksumType64 = 'sha512'
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
  
